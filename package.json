@@ -1,0 +1,24 @@
+{
+  "name": "avaliacaobackendrestapi",
+  "version": "1.0.0",
+  "description": "prova :(",
+  "homepage": "https://github.com/nathimartins590-sys/AvaliacaoBackendRestAPI#readme",
+  "bugs": {
+    "url": "https://github.com/nathimartins590-sys/AvaliacaoBackendRestAPI/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nathimartins590-sys/AvaliacaoBackendRestAPI.git"
+  },
+  "license": "ISC",
+  "author": "Nathalia",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
